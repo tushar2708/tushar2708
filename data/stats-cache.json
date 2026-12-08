@@ -1,7 +1,7 @@
 {
   "contributions": 5386,
   "forks": 24,
-  "generated_at": "2026-12-07T15:28:46Z",
+  "generated_at": "2026-12-08T15:33:27Z",
   "languages": {
     "Astro": 17680,
     "Bicep": 208322,
@@ -32,13 +32,13 @@
     "SuperCollider": 37093,
     "TypeScript": 10299228
   },
-  "lines_changed": 1030054,
-  "lines_repositories": 7,
-  "lines_verified_at": "2026-12-07T15:28:46Z",
+  "lines_changed": 977488,
+  "lines_repositories": 6,
+  "lines_verified_at": "2026-12-08T15:33:27Z",
   "repositories": 72,
   "scope": "Repositories owned by or contributed to by tushar2708",
-  "stars": 105,
+  "stars": 106,
   "traffic_repositories": 7,
-  "traffic_verified_at": "2026-12-07T15:28:46Z",
-  "traffic_views": 111
+  "traffic_verified_at": "2026-12-08T15:33:27Z",
+  "traffic_views": 93
 }
