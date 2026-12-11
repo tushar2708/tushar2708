@@ -17,55 +17,55 @@
 <text class="sans" x="398" y="192" font-size="18" font-weight="700" fill="#24292f">24</text>
 <circle cx="62" cy="222" r="5" fill="#a15c00"/>
 <text class="sans" x="80" y="227" font-size="13" fill="#57606a">All-time GitHub contributions</text>
-<text class="sans" x="398" y="227" font-size="18" font-weight="700" fill="#24292f">5,391</text>
+<text class="sans" x="398" y="227" font-size="18" font-weight="700" fill="#24292f">5,421</text>
 <circle cx="62" cy="257" r="5" fill="#6e40c9"/>
 <text class="sans" x="80" y="262" font-size="13" fill="#57606a">Repositories in scope</text>
 <text class="sans" x="398" y="262" font-size="18" font-weight="700" fill="#24292f">72</text>
 <circle cx="62" cy="292" r="5" fill="#bf3989"/>
 <text class="sans" x="80" y="297" font-size="13" fill="#57606a">Additions + deletions · 7 verified repos</text>
-<text class="sans" x="398" y="297" font-size="18" font-weight="700" fill="#24292f">1,030,450</text>
+<text class="sans" x="398" y="297" font-size="18" font-weight="700" fill="#24292f">1,031,206</text>
 <circle cx="62" cy="327" r="5" fill="#bf5700"/>
 <text class="sans" x="80" y="332" font-size="13" fill="#57606a">Views · past 14 days · 7 repos</text>
 <text class="sans" x="398" y="332" font-size="18" font-weight="700" fill="#24292f">83</text>
 <text class="mono" x="528" y="62" font-size="12" font-weight="650" fill="#57606a">REPOSITORY LANGUAGES / FILE SIZE</text>
 <text class="sans" x="528" y="98" font-size="22" font-weight="700" fill="#24292f">Current language mix</text>
-<rect x="528.00" y="122" width="138.74" height="12" rx="4" fill="#275dad"/>
-<rect x="666.74" y="122" width="128.56" height="12" rx="4" fill="#0f766e"/>
-<rect x="795.30" y="122" width="46.11" height="12" rx="4" fill="#a15c00"/>
-<rect x="841.42" y="122" width="12.19" height="12" rx="4" fill="#6e40c9"/>
-<rect x="853.61" y="122" width="10.49" height="12" rx="4" fill="#bf3989"/>
-<rect x="864.09" y="122" width="5.33" height="12" rx="4" fill="#bf5700"/>
-<rect x="869.42" y="122" width="4.76" height="12" rx="4" fill="#0969da"/>
-<rect x="874.18" y="122" width="4.22" height="12" rx="4" fill="#57606a"/>
-<rect x="878.40" y="122" width="14.60" height="12" rx="4" fill="#d0d7de"/>
+<rect x="528.00" y="122" width="136.73" height="12" rx="4" fill="#275dad"/>
+<rect x="664.73" y="122" width="132.03" height="12" rx="4" fill="#0f766e"/>
+<rect x="796.76" y="122" width="45.39" height="12" rx="4" fill="#a15c00"/>
+<rect x="842.16" y="122" width="12.18" height="12" rx="4" fill="#6e40c9"/>
+<rect x="854.33" y="122" width="10.29" height="12" rx="4" fill="#bf3989"/>
+<rect x="864.62" y="122" width="5.23" height="12" rx="4" fill="#bf5700"/>
+<rect x="869.86" y="122" width="4.67" height="12" rx="4" fill="#0969da"/>
+<rect x="874.53" y="122" width="4.14" height="12" rx="4" fill="#57606a"/>
+<rect x="878.66" y="122" width="14.34" height="12" rx="4" fill="#d0d7de"/>
 <circle cx="528" cy="166" r="5" fill="#275dad"/>
 <text class="sans" x="543" y="171" font-size="15" font-weight="650" fill="#24292f">Python</text>
-<text class="sans" x="543" y="189" font-size="13" fill="#57606a">38.0%</text>
+<text class="sans" x="543" y="189" font-size="13" fill="#57606a">37.5%</text>
 <circle cx="718" cy="166" r="5" fill="#0f766e"/>
 <text class="sans" x="733" y="171" font-size="15" font-weight="650" fill="#24292f">Go</text>
-<text class="sans" x="733" y="189" font-size="13" fill="#57606a">35.2%</text>
+<text class="sans" x="733" y="189" font-size="13" fill="#57606a">36.2%</text>
 <circle cx="528" cy="210" r="5" fill="#a15c00"/>
 <text class="sans" x="543" y="215" font-size="15" font-weight="650" fill="#24292f">TypeScript</text>
-<text class="sans" x="543" y="233" font-size="13" fill="#57606a">12.6%</text>
+<text class="sans" x="543" y="233" font-size="13" fill="#57606a">12.4%</text>
 <circle cx="718" cy="210" r="5" fill="#6e40c9"/>
 <text class="sans" x="733" y="215" font-size="15" font-weight="650" fill="#24292f">Java</text>
 <text class="sans" x="733" y="233" font-size="13" fill="#57606a">3.3%</text>
 <circle cx="528" cy="254" r="5" fill="#bf3989"/>
 <text class="sans" x="543" y="259" font-size="15" font-weight="650" fill="#24292f">HTML</text>
-<text class="sans" x="543" y="277" font-size="13" fill="#57606a">2.9%</text>
+<text class="sans" x="543" y="277" font-size="13" fill="#57606a">2.8%</text>
 <circle cx="718" cy="254" r="5" fill="#bf5700"/>
 <text class="sans" x="733" y="259" font-size="15" font-weight="650" fill="#24292f">JavaScript</text>
-<text class="sans" x="733" y="277" font-size="13" fill="#57606a">1.5%</text>
+<text class="sans" x="733" y="277" font-size="13" fill="#57606a">1.4%</text>
 <circle cx="528" cy="298" r="5" fill="#0969da"/>
 <text class="sans" x="543" y="303" font-size="15" font-weight="650" fill="#24292f">Shell</text>
 <text class="sans" x="543" y="321" font-size="13" fill="#57606a">1.3%</text>
 <circle cx="718" cy="298" r="5" fill="#57606a"/>
 <text class="sans" x="733" y="303" font-size="15" font-weight="650" fill="#24292f">Rust</text>
-<text class="sans" x="733" y="321" font-size="13" fill="#57606a">1.2%</text>
+<text class="sans" x="733" y="321" font-size="13" fill="#57606a">1.1%</text>
 <circle cx="528" cy="342" r="5" fill="#d0d7de"/>
 <text class="sans" x="543" y="347" font-size="15" font-weight="650" fill="#24292f">Other</text>
-<text class="sans" x="543" y="365" font-size="13" fill="#57606a">4.0%</text>
+<text class="sans" x="543" y="365" font-size="13" fill="#57606a">3.9%</text>
 <line x1="56" y1="374" x2="904" y2="374" stroke="#d0d7de"/>
-<text class="mono" x="56" y="392" font-size="11" fill="#57606a">Snapshot: 2026-12-10 19:45:27 UTC</text>
-<text class="mono" x="904" y="392" text-anchor="end" font-size="11" fill="#57606a">protected metrics verified: lines 2026-12-10 · views 2026-12-10</text>
+<text class="mono" x="56" y="392" font-size="11" fill="#57606a">Snapshot: 2026-12-11 20:57:47 UTC</text>
+<text class="mono" x="904" y="392" text-anchor="end" font-size="11" fill="#57606a">protected metrics verified: lines 2026-12-11 · views 2026-12-11</text>
 </svg>
