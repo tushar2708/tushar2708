@@ -1,7 +1,7 @@
 {
-  "contributions": 5630,
-  "forks": 25,
-  "generated_at": "2026-12-27T11:11:53Z",
+  "contributions": 5638,
+  "forks": 26,
+  "generated_at": "2026-12-28T13:13:37Z",
   "languages": {
     "Astro": 17680,
     "Bicep": 221691,
@@ -11,7 +11,7 @@
     "CSS": 701440,
     "Dockerfile": 26925,
     "GLSL": 4583,
-    "Go": 33252200,
+    "Go": 33286322,
     "Go Template": 356,
     "Groovy": 33097,
     "HTML": 2343021,
@@ -23,22 +23,22 @@
     "MDX": 324171,
     "Makefile": 458408,
     "PowerShell": 20816,
-    "Python": 31399103,
+    "Python": 31397139,
     "Ruby": 2581,
     "Rust": 941793,
     "SCSS": 1634,
     "Shell": 1066923,
     "Starlark": 6962,
     "SuperCollider": 37093,
-    "TypeScript": 10430917
+    "TypeScript": 10433846
   },
-  "lines_changed": 939907,
-  "lines_repositories": 6,
-  "lines_verified_at": "2026-12-27T11:11:53Z",
+  "lines_changed": 1068544,
+  "lines_repositories": 7,
+  "lines_verified_at": "2026-12-28T13:13:37Z",
   "repositories": 72,
   "scope": "Repositories owned by or contributed to by tushar2708",
   "stars": 112,
   "traffic_repositories": 7,
-  "traffic_verified_at": "2026-12-27T11:11:53Z",
-  "traffic_views": 85
+  "traffic_verified_at": "2026-12-28T13:13:37Z",
+  "traffic_views": 70
 }
