@@ -123,7 +123,7 @@
   </tr>
   <tr>
     <td width="190" valign="top"><a href="https://blog.smritea.ai/search-methods-and-rerankers"><img src="https://blog.smritea.ai/search-methods-and-rerankers/og.png" width="180" alt="Smritea search methods and rerankers: which to pick"></a></td>
-    <td valign="top"><a href="https://blog.smritea.ai/search-methods-and-rerankers"><strong>Smritea search methods and rerankers: which to pick</strong></a><br><sub>Smritea Blog · 2026-10-15</sub><br><br>Smritea has three search methods and six rerankers. Learn what each does, what it costs in credits, and which limits apply.</td>
+    <td valign="top"><a href="https://blog.smritea.ai/search-methods-and-rerankers"><strong>Smritea search methods and rerankers: which to pick</strong></a><br><sub>Smritea Blog · 2026-10-15</sub><br><br>Smritea has three search methods and seven rerankers. Learn what each does, what it costs in credits, and which limits apply.</td>
   </tr>
 </table>
 <!-- PROFILE:WRITE:END -->
